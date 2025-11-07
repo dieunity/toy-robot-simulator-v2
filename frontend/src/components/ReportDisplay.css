@@ -1,0 +1,19 @@
+.report-display {
+  padding: 0.75em;
+  border: 1px solid #ccc;
+  background-color: #70ad93;
+  color: black;
+  height: 1em;
+  display: flex;
+  align-items: center;
+}
+
+.report-display.report-hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.report-display.report-empty {
+  background-color: #f5f5f5;
+  color: #666;
+}
